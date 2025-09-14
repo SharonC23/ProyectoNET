@@ -1,0 +1,58 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - LigaA</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/LigaA.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <ul class="navbar-nav flex-grow-1">
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Home" asp-action="Index">Inicio</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Equipo" asp-action="Index">Equipos</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Partido" asp-action="Index">Partidos</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Jugadore" asp-action="Index">Jugadores</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Anfitrion" asp-action="Index">Anfitriones</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Usuario" asp-action="Index">Usuarios</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="Sancione" asp-action="Index">Sanciones</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link text-dark" asp-controller="CodigosRegistro" asp-action="Index">Códigos</a>
+    </li>
+</ul>
+
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - LigaA - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
